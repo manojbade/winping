@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>WinPing</h1>
+<p>Your wins, always in your pocket</p>
+
+{% if error %}
+<article class="contrast">{{ error }}</article>
+{% endif %}
+
+<form method="post" action="/auth/signup">
+  <label for="phone_number">Phone number</label>
+  <input type="tel" id="phone_number" name="phone_number" placeholder="+1234567890" required>
+  <button type="submit">Send Code</button>
+</form>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>WinPing</h1>
+<p>Welcome back.</p>
+
+<section>
+  <a href="/wins/new" role="button">+ Add Win</a>
+  <form method="post" action="/auth/logout" style="display:inline">
+    <button type="submit" class="secondary">Log out</button>
+  </form>
+</section>
+
+<section>
+  <h2>Recent Wins</h2>
+  {% if wins %}
+    {% for win in wins %}
+      <article>
+        <p>{{ win.raw_content }}</p>
+        <footer>
+          <small>{{ win.created_at.strftime('%b %d, %Y') }}{% if win.win_category %} • {{ win.win_category }}{% endif %}</small>
+        </footer>
+      </article>
+    {% endfor %}
+  {% else %}
+    <p>No wins yet. Add your first win.</p>
+  {% endif %}
+</section>
+{% endblock %}

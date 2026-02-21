@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Add Win</h1>
+
+{% if error %}
+<article class="contrast">{{ error }}</article>
+{% endif %}
+
+<form method="post" action="/wins">
+  <label for="content">What is your win?</label>
+  <textarea id="content" name="content" rows="4" placeholder="Deployed to Railway successfully..." required></textarea>
+
+  <label for="category">Category (optional)</label>
+  <select id="category" name="category">
+    <option value="">Choose...</option>
+    <option value="career">Career</option>
+    <option value="visa">Visa</option>
+    <option value="technical">Technical</option>
+    <option value="personal">Personal</option>
+    <option value="other">Other</option>
+  </select>
+
+  <button type="submit">Save Win</button>
+  <a href="/dashboard" role="button" class="secondary">Cancel</a>
+</form>
+{% endblock %}

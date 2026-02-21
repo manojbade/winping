@@ -1,0 +1,89 @@
+/* WinPing Custom Styles - Minimal UI */
+/* Using !important to override Pico.css defaults */
+
+body {
+  padding-top: 24px;
+}
+
+/* Smaller, more compact buttons - FORCE override */
+button,
+[role="button"],
+a[role="button"],
+input[type="submit"],
+input[type="button"] {
+  font-size: 0.875rem !important;
+  padding: 0.5rem 1rem !important;
+  min-height: auto !important;
+  max-height: 40px !important;
+  line-height: 1.4 !important;
+  font-weight: 500 !important;
+}
+
+/* Even smaller secondary buttons */
+button.secondary,
+[role="button"].secondary {
+  font-size: 0.8rem !important;
+  padding: 0.4rem 0.8rem !important;
+  max-height: 36px !important;
+}
+
+/* Compact form elements */
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+textarea,
+select {
+  font-size: 0.9rem !important;
+  padding: 0.6rem 0.75rem !important;
+  min-height: auto !important;
+}
+
+textarea {
+  min-height: 100px !important;
+  max-height: 200px;
+}
+
+/* Tighter spacing */
+section {
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  font-size: 1.75rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+/* Compact article cards (wins display) */
+article {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+article p {
+  margin-bottom: 0.5rem;
+}
+
+article footer small {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+article.contrast {
+  background: #111;
+  color: #fff;
+}
+
+/* Mobile: maintain touch targets */
+@media (max-width: 768px) {
+  button,
+  [role="button"],
+  a[role="button"] {
+    min-height: 44px;
+    padding: 0.6rem 1rem;
+  }
+}
